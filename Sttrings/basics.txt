@@ -1,0 +1,24 @@
+str.length();              // length
+str.charAt(0);             // first character
+str.toUpperCase();
+str.toLowerCase();
+str.equals("hello");
+str.equalsIgnoreCase("HELLO");
+str.substring(1, 4);
+str.indexOf('l');
+str.contains("ell");
+str.replace('l', 'x');
+str.trim();
+
+
+
+quetsion
+
+Internal working of hashmap
+            logic==>binary
+
+
+Interview Quetions
+programming paradam ,declarative and imprative,parent of all predefined clases =>object,why string is immutable , == vs .equal(),why main is static method,what is interface,static method vs non static method , final keyword ,java robust language why ,why secured java
+
+
