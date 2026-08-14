@@ -15,7 +15,13 @@ public class Palindrom {
             ans = ans * 10 + rem;
             num = num / 10;
         }
-         System.out.println(ans);
+         if (ans == num) {
+            System.out.println("Palindrom!!");
+        }
+        else{
+            System.out.println("Not a palindrom");
+        }
     }
+    
 
 }
